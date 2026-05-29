@@ -907,4 +907,40 @@ int main() {
     return 0;
 }
 */
+/*
+#include <stdio.h>
 
+union Data {
+    int a;
+    char b;
+};
+
+int main() {
+    union Data d;
+
+    d.a = 75;               // store value in 'a'
+    printf("a = %d\n", d.a);
+
+    d.b ='A';              // now store value in 'b'
+    printf("b = %c\n", d.b);
+
+    printf("a = %d\n", d.a); // check 'a' again
+
+    return 0;
+}
+*/
+
+#include <stdio.h>
+
+int Fibonacci(int n) {
+    if (n == 0) return 0;
+    else if (n == 1) return 1;
+    else return Fibonacci(n-1) + Fibonacci(n - 2);
+}
+
+int main(void) {
+    int n = 10;
+    int Fn = Fibonacci(n);
+    printf("Fibonacci(%d) = %d\n", n, Fn);
+    return 0;
+}
