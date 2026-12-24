@@ -929,7 +929,7 @@ int main() {
     return 0;
 }
 */
-
+/*
 #include <stdio.h>
 
 int Fibonacci(int n) {
@@ -944,3 +944,22 @@ int main(void) {
     printf("Fibonacci(%d) = %d\n", n, Fn);
     return 0;
 }
+*/
+/*
+#include <stdio.h>
+
+void staticVarExample(void) {
+    static int number = 0;
+    number++;
+    printf("the static number variable is: %d\n", number);
+}
+
+int main(void) {
+    staticVarExample();
+    staticVarExample();
+    staticVarExample();
+    return 0;
+}
+*/
+
+#
