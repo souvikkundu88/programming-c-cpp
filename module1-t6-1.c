@@ -14,3 +14,12 @@
 //     puts(output);
 // }
 
+    //#include <stdio.h>
+
+    int main() {
+
+        puts("I am Souvik.");
+        puts("I am 38 years old.");
+
+        return 0;
+    }
